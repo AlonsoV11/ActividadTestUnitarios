@@ -6,6 +6,10 @@ public class Coche {
 
     private String marca;
 
+    public Coche(String s) {
+    }
+
+
     public String getMatricula() {
         return matricula;
     }
